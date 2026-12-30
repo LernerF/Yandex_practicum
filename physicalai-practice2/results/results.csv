@@ -1,0 +1,7 @@
+experiment,code_change,command,mean_reward,sr,grasps,inference_reward,train_minutes,checkpoint
+baseline,—,python3 train.py --exp_name baseline,698.88,0/10,0/10,700.58,75.0,model_1000.pt
+max_iters_500,—,python3 train.py --max_iters 500 --exp_name max_iters_500,687.78,0/10,0/10,697.25,38.4,model_499.pt
+box_target_strong,env_cfg.reward_config.scales.box_target = 40.0,python3 train.py --exp_name box_target_strong,973.07,0/10,0/10,688.13,73.0,model_1000.pt
+qpos_strong,env_cfg.reward_config.scales.robot_target_qpos = 30.0,python3 train.py --exp_name qpos_strong,4536.15,0/10,0/10,106.70,64.5,model_1000.pt
+no_floor_collision_x10,env_cfg.reward_config.scales.no_floor_collision = 2.5,python3 train.py --exp_name no_floor_collision_x10,1718.21,10/10,10/10,1513.29,72.2,model_1000.pt
+baseline_repeat,—,python3 train.py --exp_name baseline_repeat,1407.51,10/10,10/10,1421.78,73.7,model_1000.pt
